@@ -1,3 +1,7 @@
+Chat simulator
+
+http://127.0.0.1:8090/chat-simulator
+
 # Corporate Web
 [Welcome to the aijurisdictionagents wiki!
 ](https://www.aiagenticsolutions.eu)
