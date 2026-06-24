@@ -1,11 +1,12 @@
 PROD:
 
    a. Monitoring: https://admin.jurisdigta.eu/grafana/d/jurisdigta-system-logs/jurisdigta-system-logs
+
    b. frondend:
       https://agent.jurisdigta.eu/health       
       https://web.jurisdigta.eu/health        
-   c. https://api.jurisdigta.eu/health   
-   d. https://mcp.jurisdigta.eu/health     
+   c. api: https://api.jurisdigta.eu/health   
+   d. mcp: https://mcp.jurisdigta.eu/health     
 
 Interna:  document-processor
           document-engine-service
