@@ -1,4 +1,5 @@
 PROD:
+   z. Architecture AI flow: https://github.com/mmaideveloper/aijurisdictionagents/blob/main/architecture/index.md
 
    a. Monitoring: https://admin.jurisdigta.eu/grafana/d/jurisdigta-system-logs/jurisdigta-system-logs
 
